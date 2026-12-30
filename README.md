@@ -1,5 +1,7 @@
 # 📊 ApexPlanet Data Analytics Internship — Task 2
 
+> **Note:** All 8 chart images are uploaded in the main repository folder (e.g. 1_hist_sales_age.png, 2_bar_category_revenue.png, ...).
+
 ## Objective
 Exploratory Data Analysis (EDA) & Business Intelligence using Python, SQL, and Dashboard Mock-up.
 
