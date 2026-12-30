@@ -1,0 +1,40 @@
+NUMERICAL SUMMARY
+             count       mean        std     min       25%        50%        75%        max     median
+Age          992.0      41.37      13.67   18.00     30.00      41.00      53.00      65.00      41.00
+Quantity     992.0       5.44       2.84    1.00      3.00       5.00       8.00      10.00       5.00
+Unit_Price   992.0   25451.14   14182.86  145.78  13840.47   25348.04   37449.96   49997.53   25348.04
+Total_Sales  992.0  139218.06  114062.02  437.34  47066.63  108123.10  203607.84  493677.50  108123.10
+
+CATEGORICAL COUNTS
+
+--- Gender ---
+Gender
+Male      505
+Female    487
+
+--- City ---
+City
+Patna        135
+Kolkata      131
+Mumbai       130
+Hyderabad    125
+Delhi        125
+Bengaluru    119
+Gaya         117
+Pune          98
+Unknown       12
+
+--- Category ---
+Category
+Electronics    352
+Education      176
+Furniture      158
+Fashion        156
+Grocery        150
+
+--- Age_Group ---
+Age_Group
+36-50    315
+50+      305
+26-35    216
+18-25    156

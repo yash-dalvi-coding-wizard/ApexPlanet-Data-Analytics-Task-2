@@ -1,0 +1,59 @@
+SQL BUSINESS QUESTIONS & RESULTS
+Database: sales.db (SQLite)
+
+
+=== Q1_top_products ===
+Product    Category  Total_Revenue  Units_Sold
+ Laptop Electronics    25301994.63         963
+ Mobile Electronics    25300953.42        1007
+   Book   Education    24971515.81         972
+   Rice     Grocery    21431117.47         807
+  Chair   Furniture    21262834.25         846
+
+
+=== Q2_monthly_trend ===
+Order_Month_Name  Order_Month  Total_Orders  Monthly_Revenue
+         January            1            75      10044599.63
+        February            2            83      11017185.08
+           March            3            88      13051317.45
+           April            4            80      12222700.17
+             May            5            85      10984689.25
+            June            6            83      12912332.64
+            July            7            83      11746226.80
+          August            8            74       9189743.99
+       September            9            79       9179896.29
+         October           10            84      12500936.50
+        November           11            75      12145389.14
+        December           12            98      12299904.44
+
+
+=== Q3_category_revenue ===
+   Category  Total_Orders  Avg_Order_Value  Total_Revenue
+Electronics           352        143758.38    50602948.05
+  Education           176        141883.61    24971515.81
+    Grocery           150        142874.12    21431117.47
+  Furniture           158        134574.90    21262834.25
+    Fashion           156        127153.18    19835895.79
+
+
+=== Q4_top_cities ===
+     City  Total_Orders  Total_Revenue
+    Patna           135    19285966.89
+   Mumbai           130    18586479.81
+  Kolkata           131    18574031.24
+Bengaluru           119    18418711.34
+Hyderabad           125    17166766.87
+
+
+=== Q5_age_group ===
+Age_Group  Total_Orders  Avg_Spend  Total_Spend
+    36-50           315  144199.40  45422809.54
+      50+           305  136304.60  41572901.84
+    26-35           216  134960.41  29151448.27
+    18-25           156  140750.97  21957151.72
+
+
+=== Q6_multitable_join ===
+Gender  Unique_Customers  Total_Orders  Total_Revenue  Avg_Order_Value
+  Male               479           502    71490574.65         142411.5
+Female               462           490    66613736.72         135946.4
